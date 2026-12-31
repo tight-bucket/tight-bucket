@@ -1,0 +1,8 @@
+{"ts": "2026-12-31T16:40:52Z", "event": "intent", "mode": "engage", "rail": "pixelfed", "item": "post-1798735252", "hash": "a16b257251b05331c252ac48"}
+{"ts": "2026-12-31T16:40:52Z", "event": "result", "mode": "engage", "rail": "pixelfed", "item": "post-1798735252", "hash": "a16b257251b05331c252ac48", "status": "parked", "ref": {}, "detail": "PIXELFED_TOKEN not set"}
+{"ts": "2026-12-31T16:40:52Z", "event": "intent", "mode": "engage", "rail": "bluesky", "item": "post-1798735252", "hash": "7ce625b5d270956d676cb9ec"}
+{"ts": "2026-12-31T16:40:52Z", "event": "result", "mode": "engage", "rail": "bluesky", "item": "post-1798735252", "hash": "7ce625b5d270956d676cb9ec", "status": "parked", "ref": {}, "detail": "BSKY_ID/BSKY_PASS not set"}
+{"ts": "2026-12-31T16:40:52Z", "event": "intent", "mode": "engage", "rail": "mastodon", "item": "post-1798735252", "hash": "d236c58be2dda368e1e35f9c"}
+{"ts": "2026-12-31T16:40:52Z", "event": "result", "mode": "engage", "rail": "mastodon", "item": "post-1798735252", "hash": "d236c58be2dda368e1e35f9c", "status": "parked", "ref": {}, "detail": "MASTODON_INSTANCE/TOKEN not set"}
+{"ts": "2026-12-31T16:40:52Z", "event": "intent", "mode": "engage", "rail": "nostr", "item": "post-1798735252", "hash": "0afd4b1655f4d5f932c2e35b"}
+{"ts": "2026-12-31T16:40:52Z", "event": "result", "mode": "engage", "rail": "nostr", "item": "post-1798735252", "hash": "0afd4b1655f4d5f932c2e35b", "status": "parked", "ref": {}, "detail": "NOSTR_SK/NOSTR_NSEC not set"}
