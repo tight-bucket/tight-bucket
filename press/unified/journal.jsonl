@@ -30,3 +30,19 @@
 {"ts": "2026-12-31T16:54:02Z", "event": "result", "mode": "press", "rail": "mastodon", "item": "shipping-shown-late", "hash": "ef632d0e563646f38263e2ac", "status": "parked", "ref": {}, "detail": "MASTODON_INSTANCE/TOKEN not set"}
 {"ts": "2026-12-31T16:54:02Z", "event": "intent", "mode": "press", "rail": "nostr", "item": "shipping-shown-late", "hash": "53e2017c882a9e20a49a90bc"}
 {"ts": "2026-12-31T16:54:02Z", "event": "result", "mode": "press", "rail": "nostr", "item": "shipping-shown-late", "hash": "53e2017c882a9e20a49a90bc", "status": "parked", "ref": {}, "detail": "NOSTR_SK/NOSTR_NSEC not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "engage", "rail": "pixelfed", "item": "post-1798736188", "hash": "3d125cb64199aa50a0ca952f"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "engage", "rail": "pixelfed", "item": "post-1798736188", "hash": "3d125cb64199aa50a0ca952f", "status": "parked", "ref": {}, "detail": "PIXELFED_TOKEN not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "engage", "rail": "bluesky", "item": "post-1798736188", "hash": "f886812ca70ad29420710810"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "engage", "rail": "bluesky", "item": "post-1798736188", "hash": "f886812ca70ad29420710810", "status": "parked", "ref": {}, "detail": "BSKY_ID/BSKY_PASS not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "engage", "rail": "mastodon", "item": "post-1798736188", "hash": "d4c2195093c035ef93301826"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "engage", "rail": "mastodon", "item": "post-1798736188", "hash": "d4c2195093c035ef93301826", "status": "parked", "ref": {}, "detail": "MASTODON_INSTANCE/TOKEN not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "engage", "rail": "nostr", "item": "post-1798736188", "hash": "91c793159ad20a0ed6eb7e6f"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "engage", "rail": "nostr", "item": "post-1798736188", "hash": "91c793159ad20a0ed6eb7e6f", "status": "parked", "ref": {}, "detail": "NOSTR_SK/NOSTR_NSEC not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "press", "rail": "pixelfed", "item": "shipping-shown-late", "hash": "b5157e92ba87b4259773283f"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "press", "rail": "pixelfed", "item": "shipping-shown-late", "hash": "b5157e92ba87b4259773283f", "status": "parked", "ref": {}, "detail": "PIXELFED_TOKEN not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "press", "rail": "bluesky", "item": "shipping-shown-late", "hash": "b33017039c68fcfdc5d25926"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "press", "rail": "bluesky", "item": "shipping-shown-late", "hash": "b33017039c68fcfdc5d25926", "status": "parked", "ref": {}, "detail": "BSKY_ID/BSKY_PASS not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "press", "rail": "mastodon", "item": "shipping-shown-late", "hash": "ef632d0e563646f38263e2ac"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "press", "rail": "mastodon", "item": "shipping-shown-late", "hash": "ef632d0e563646f38263e2ac", "status": "parked", "ref": {}, "detail": "MASTODON_INSTANCE/TOKEN not set"}
+{"ts": "2026-12-31T16:56:28Z", "event": "intent", "mode": "press", "rail": "nostr", "item": "shipping-shown-late", "hash": "53e2017c882a9e20a49a90bc"}
+{"ts": "2026-12-31T16:56:28Z", "event": "result", "mode": "press", "rail": "nostr", "item": "shipping-shown-late", "hash": "53e2017c882a9e20a49a90bc", "status": "parked", "ref": {}, "detail": "NOSTR_SK/NOSTR_NSEC not set"}
